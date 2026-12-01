@@ -1,0 +1,20 @@
+---
+title: "EMELY PAMELA"
+output:
+  pdf_document: default
+  html_document: default
+date: "2026-12-01"
+---
+
+```{r}
+# Leer los folios del Excel
+datos <- readxl::read_excel("Folios_papeleria_10000.xlsx", sheet = "Folios")
+folios <- datos$Folio
+
+# ¿Cuáles folios se repiten?
+folios[duplicated(folios)]
+
+# ¿Cuántos folios diferentes hay?
+length(unique(folios))
+```
+
